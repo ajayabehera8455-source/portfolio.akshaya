@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akshaya Kumar Behera | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#0f0f0f,#1a1a1a,#111,#000);
+background-size:400% 400%;
+animation:bgAnimation 12s ease infinite;
+color:white;
+}
+
+/* Animated Background */
+@keyframes bgAnimation{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(8px);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+font-size:22px;
+color:#00f2ff;
+text-shadow:0 0 10px #00f2ff;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00f2ff;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:90px 8%;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.hero-text span{
+color:#00f2ff;
+text-shadow:0 0 15px #00f2ff;
+}
+
+.hero-text p{
+color:#ccc;
+line-height:1.6;
+margin-bottom:25px;
+max-width:550px;
+}
+
+.hero-btn{
+padding:12px 30px;
+background:#00f2ff;
+color:black;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+box-shadow:0 0 20px #00f2ff;
+}
+
+.hero-btn:hover{
+transform:translateY(-5px);
+}
+
+/* IMAGE */
+
+.hero-img{
+flex:1;
+text-align:center;
+}
+
+.hero-img img{
+width:330px;
+max-width:100%;
+border-radius:20px;
+box-shadow:0 0 40px rgba(0,242,255,0.5);
+animation:float 4s ease-in-out infinite;
+}
+
+/* Floating Animation */
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 8%;
+}
+
+section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+color:#00f2ff;
+text-shadow:0 0 10px #00f2ff;
+}
+
+.card{
+background:#111;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 0 20px rgba(0,242,255,0.1);
+transition:0.4s;
+border:1px solid rgba(0,242,255,0.2);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 30px rgba(0,242,255,0.4);
+}
+
+/* SKILLS GRID */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+/* CONTACT */
+
+a{
+color:#00f2ff;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#000;
+color:#00f2ff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding:60px 5%;
+}
+
+.hero-text h1{
+font-size:32px;
+}
+
+.hero-img img{
+width:240px;
+margin-bottom:30px;
+}
+
+nav ul{
+display:none;
+}
+
+section{
+padding:60px 5%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Akshaya Kumar</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div class="hero-text">
+<h1>Hello, I'm <span>Akshaya Kumar Behera</span></h1>
+<p>MBA student in Marketing & IT with hands-on experience in Business Development, Sales Strategy and Customer Engagement.</p>
+
+<button class="hero-btn" onclick="location.href='#contact'">Hire Me</button>
+</div>
+
+<div class="hero-img">
+<img src="profile.jpg" alt="Akshaya Kumar">
+</div>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+Passionate MBA student with strong leadership, analytical and business development skills. Experienced in coordinating branch performance and implementing growth strategies.
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<strong>MBA (Marketing & IT)</strong><br>
+United School of Business Management (2023-2025)
+</div>
+
+<div class="card">
+<strong>B.A Economics (Hons)</strong><br>
+Fakir Mohan University (2020-2023)
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="card">
+<strong>Business Development Coordinator</strong><br>
+Muthoot Mercantile Ltd – 2025-Present
+</div>
+
+<div class="card">
+<strong>Customer Relationship Executive</strong><br>
+Max Fashion India – 2024
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="card">Leadership</div>
+<div class="card">Negotiation</div>
+<div class="card">Team Management</div>
+<div class="card">Time Management</div>
+<div class="card">MS Excel</div>
+<div class="card">Business Analysis</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+📍 HSR Layout, Bangalore<br><br>
+📞 +91 8455092030<br><br>
+📧 akshayabehera7721@gmail.com<br><br>
+🔗 <a href="https://www.linkedin.com/in/akshayabehera7721" target="_blank">LinkedIn Profile</a>
+</div>
+</section>
+
+<footer>
+© 2026 Akshaya Kumar Behera | All Rights Reserved
+</footer>
+
+</body>
+</html>
